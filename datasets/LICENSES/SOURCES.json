@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "licenses": [
+    {
+      "file": "Zheng-repository-GPL-3.0.txt",
+      "official_source_url": "https://raw.githubusercontent.com/zxaoyou/segmentation_WBC/master/LICENSE",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "size_bytes": 35147
+    },
+    {
+      "file": "CC-BY-4.0.txt",
+      "official_source_url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "size_bytes": 18657
+    },
+    {
+      "file": "Zheng-data-CC-BY-NC-3.0.txt",
+      "official_source_url": "https://creativecommons.org/licenses/by-nc/3.0/legalcode.txt",
+      "sha256": "45526cb7a15234d8d686a3ba5f11b607516f90662d125d5423eb2b57f474e5e4",
+      "size_bytes": 20479
+    },
+    {
+      "file": "SegPC-CC-BY-NC-SA-4.0.txt",
+      "official_source_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt",
+      "sha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
+      "size_bytes": 20850
+    }
+  ]
+}

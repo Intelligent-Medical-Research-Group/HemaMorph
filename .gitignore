@@ -1,0 +1,69 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Test, coverage, and generated artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+test-results/
+test_outputs/
+tmp/
+*.log
+
+# Training outputs and binary checkpoints
+outputs/
+checkpoints/
+HemaMorph-Weights/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Data packages, manifests generated from private paths, and spreadsheets
+data/
+HemaMorph-Datasets/
+private/
+private_mapping/
+private_mappings/
+*private*mapping*
+*patient*map*
+*id_mapping*
+*.xlsx
+*.xls
+*.xlsm
+
+# Caches and editor/OS metadata
+.cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+._*
+.AppleDouble/
+.LSOverride
+Thumbs.db
+desktop.ini
+
+# Repository dataset/weight directories: documentation allowlist only
+/datasets/**
+!/datasets/**/
+!/datasets/**/README*.md
+!/datasets/**/LICENSE*
+!/datasets/LICENSES/*.txt
+!/datasets/LICENSES/SOURCES.json
+!/datasets/inventory.json
+/weights/**
+!/weights/README.md
+!/weights/LICENSE.md
+!/weights/checkpoint_index.json
+!/weights/SHA256SUMS
