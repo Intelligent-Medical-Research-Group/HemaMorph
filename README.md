@@ -6,12 +6,12 @@ The repository covers SSL pretraining and checkpoint loading. It does not includ
 
 ## Downloads
 
-Datasets and binary checkpoints will be distributed on **Baidu Netdisk**. Uploads are not complete; links and extraction codes will be added here.
+Datasets and binary checkpoints are available separately on **Baidu Netdisk**:
 
 | Package | Baidu Netdisk link | Extraction code | Repository files |
 |---|---|---|---|
-| HemaMorph-Datasets | Pending upload | Pending | [Descriptions and licenses](datasets/README.md) |
-| HemaMorph-Weights | Pending upload | Pending | [Checkpoint index and license](weights/README.md) |
+| HemaMorph-Datasets | [Download datasets](https://pan.baidu.com/s/1GgY6uAHxZb-jWywzw0y8JQ) | `fnja` | [Descriptions and licenses](datasets/README.md) |
+| HemaMorph-Weights | [Download weights](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [Checkpoint index and license](weights/README.md) |
 
 ## Repository layout
 

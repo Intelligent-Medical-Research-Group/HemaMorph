@@ -1,17 +1,18 @@
 {
   "format_version": 1,
   "collection": "HemaMorph-Datasets",
-  "generated_at": "2026-09-18T08:31:26.909270+00:00",
+  "generated_at": "2026-09-18T16:03:45.002811+00:00",
   "path_format": "POSIX paths relative to the HemaMorph-Datasets root",
   "hashing": {
     "algorithm": "sha256",
-    "hashed_file_count": 981483,
-    "unhashed_file_count": 768695,
+    "hashed_file_count": 983945,
+    "unhashed_file_count": 768677,
     "scope_counts": {
       "release_metadata_full_readback": 47,
       "selected_small_metadata_or_annotation": 14595,
       "archive_payload_sha256": 966841,
-      "size_only": 768695
+      "size_only": 768677,
+      "remote_source_full_readback": 2462
     },
     "note": "Existing data checksums are retained; edited documentation hashes are updated. Hash scope is recorded per file."
   },
@@ -19,12 +20,12 @@
     "system metadata files": 369801
   },
   "totals": {
-    "file_count": 1750178,
-    "bytes": 178815718596,
+    "file_count": 1752622,
+    "bytes": 178878132067,
     "extensions": {
       ".md": {
         "file_count": 35,
-        "bytes": 24935
+        "bytes": 25306
       },
       ".txt": {
         "file_count": 13372,
@@ -32,7 +33,7 @@
       },
       ".json": {
         "file_count": 4447,
-        "bytes": 446784276
+        "bytes": 446784656
       },
       ".tif": {
         "file_count": 81214,
@@ -59,32 +60,28 @@
         "bytes": 936615
       },
       ".jpg": {
-        "file_count": 1530748,
-        "bytes": 63395686497
+        "file_count": 1530747,
+        "bytes": 63395620186
       },
       ".jpeg": {
         "file_count": 25009,
         "bytes": 250457741
       },
       ".png": {
-        "file_count": 56226,
-        "bytes": 6922339936
+        "file_count": 58687,
+        "bytes": 6984850204
       },
       ".bmp": {
         "file_count": 20349,
         "bytes": 90798950398
       },
       "<none>": {
-        "file_count": 2,
-        "bytes": 1077
+        "file_count": 1,
+        "bytes": 1065
       },
       ".xml": {
         "file_count": 364,
         "bytes": 1214393
-      },
-      ".py": {
-        "file_count": 15,
-        "bytes": 31225
       },
       ".yaml": {
         "file_count": 2,
@@ -483,12 +480,12 @@
       ]
     },
     "object_detection": {
-      "file_count": 32303,
-      "bytes": 4740125600,
+      "file_count": 32287,
+      "bytes": 4738744089,
       "extensions": {
         "<none>": {
-          "file_count": 2,
-          "bytes": 1077
+          "file_count": 1,
+          "bytes": 1065
         },
         ".xml": {
           "file_count": 364,
@@ -499,16 +496,12 @@
           "bytes": 9975083
         },
         ".jpg": {
-          "file_count": 7890,
-          "bytes": 285290842
+          "file_count": 7889,
+          "bytes": 285224531
         },
         ".md": {
           "file_count": 4,
           "bytes": 1992
-        },
-        ".py": {
-          "file_count": 13,
-          "bytes": 27041
         },
         ".csv": {
           "file_count": 1,
@@ -523,8 +516,8 @@
           "bytes": 84504
         },
         ".png": {
-          "file_count": 10649,
-          "bytes": 4418610030
+          "file_count": 10648,
+          "bytes": 4417321883
         },
         ".pdf": {
           "file_count": 1,
@@ -541,12 +534,12 @@
       },
       "subdatasets": {
         "BCCD": {
-          "file_count": 743,
-          "bytes": 9085917,
+          "file_count": 735,
+          "bytes": 9006146,
           "extensions": {
             "<none>": {
-              "file_count": 2,
-              "bytes": 1077
+              "file_count": 1,
+              "bytes": 1065
             },
             ".xml": {
               "file_count": 364,
@@ -557,16 +550,12 @@
               "bytes": 11152
             },
             ".jpg": {
-              "file_count": 365,
-              "bytes": 7641704
+              "file_count": 364,
+              "bytes": 7575393
             },
             ".md": {
               "file_count": 1,
               "bytes": 463
-            },
-            ".py": {
-              "file_count": 6,
-              "bytes": 13448
             },
             ".csv": {
               "file_count": 1,
@@ -623,8 +612,8 @@
           }
         },
         "TXL-PBC": {
-          "file_count": 2535,
-          "bytes": 47139389,
+          "file_count": 2527,
+          "bytes": 45837649,
           "extensions": {
             ".txt": {
               "file_count": 1262,
@@ -643,16 +632,12 @@
               "bytes": 114
             },
             ".png": {
-              "file_count": 1261,
-              "bytes": 45064287
+              "file_count": 1260,
+              "bytes": 43776140
             },
             ".pdf": {
               "file_count": 1,
               "bytes": 1285790
-            },
-            ".py": {
-              "file_count": 7,
-              "bytes": 13593
             }
           }
         }
@@ -810,12 +795,12 @@
       ]
     },
     "segmentation": {
-      "file_count": 8385,
-      "bytes": 22436269096,
+      "file_count": 10845,
+      "bytes": 22500064078,
       "extensions": {
         ".md": {
           "file_count": 5,
-          "bytes": 3257
+          "bytes": 3628
         },
         ".csv": {
           "file_count": 1,
@@ -825,17 +810,13 @@
           "file_count": 3666,
           "bytes": 604996059
         },
-        ".py": {
-          "file_count": 2,
-          "bytes": 4184
-        },
         ".bmp": {
           "file_count": 3808,
           "bytes": 21519531920
         },
         ".png": {
-          "file_count": 898,
-          "bytes": 9067704
+          "file_count": 3360,
+          "bytes": 72866119
         },
         ".txt": {
           "file_count": 1,
@@ -843,7 +824,7 @@
         },
         ".json": {
           "file_count": 4,
-          "bytes": 302634918
+          "bytes": 302635298
         }
       },
       "subdatasets": {
@@ -866,16 +847,12 @@
           }
         },
         "SegPC": {
-          "file_count": 3909,
-          "bytes": 21488673417,
+          "file_count": 3907,
+          "bytes": 21488669233,
           "extensions": {
             ".md": {
               "file_count": 1,
               "bytes": 1320
-            },
-            ".py": {
-              "file_count": 2,
-              "bytes": 4184
             },
             ".bmp": {
               "file_count": 3408,
@@ -924,8 +901,8 @@
           }
         },
         "ZhongNan-HR": {
-          "file_count": 2472,
-          "bytes": 883684521,
+          "file_count": 4934,
+          "bytes": 947483687,
           "extensions": {
             ".txt": {
               "file_count": 1,
@@ -933,15 +910,19 @@
             },
             ".md": {
               "file_count": 1,
-              "bytes": 518
+              "bytes": 889
             },
             ".json": {
               "file_count": 4,
-              "bytes": 302634918
+              "bytes": 302635298
             },
             ".jpg": {
               "file_count": 2466,
               "bytes": 581030428
+            },
+            ".png": {
+              "file_count": 2462,
+              "bytes": 63798415
             }
           }
         }

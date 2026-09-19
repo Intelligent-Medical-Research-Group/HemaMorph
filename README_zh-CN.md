@@ -4,12 +4,12 @@
 
 ## 百度网盘下载
 
-数据集和权重通过百度网盘单独发布。目前尚未完成上传，以下入口预留，后续补充分享链接和提取码。
+数据集和权重通过百度网盘单独发布，下载链接及提取码如下。
 
 | 内容 | 百度网盘链接 | 提取码 | 仓库内文件 |
 |---|---|---|---|
-| HemaMorph-Datasets 数据集 | 待上传 | 待补充 | [说明及许可证](datasets/README_zh-CN.md) |
-| HemaMorph-Weights 权重 | 待上传 | 待补充 | [权重索引及许可证](weights/README.md) |
+| HemaMorph-Datasets 数据集 | [下载数据集](https://pan.baidu.com/s/1GgY6uAHxZb-jWywzw0y8JQ) | `fnja` | [说明及许可证](datasets/README_zh-CN.md) |
+| HemaMorph-Weights 权重 | [下载权重](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [权重索引及许可证](weights/README.md) |
 
 ## 仓库结构
 
