@@ -10,7 +10,7 @@ Datasets and binary checkpoints are available separately on **Baidu Netdisk**:
 
 | Package | Baidu Netdisk link | Extraction code | Repository files |
 |---|---|---|---|
-| HemaMorph-Datasets | [Download datasets](https://pan.baidu.com/s/1GgY6uAHxZb-jWywzw0y8JQ) | `fnja` | [Descriptions and licenses](datasets/README.md) |
+| HemaMorph-Datasets | [Download datasets](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [Descriptions and licenses](datasets/README.md) |
 | HemaMorph-Weights | [Download weights](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [Checkpoint index and license](weights/README.md) |
 
 ## Repository layout
