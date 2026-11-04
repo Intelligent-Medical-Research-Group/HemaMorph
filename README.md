@@ -2,7 +2,7 @@
 
 HemaMorph is a two-stage self-supervised foundation model for hematological cell images. This repository contains the self-supervised learning (SSL) implementation for **HemaMorph ViT-B** and **HemaMorph ConvNeXt-B**, offline loaders for released checkpoints, and launch configurations aligned with the manuscript *HemaMorph: A Million-Scale Self-Supervised Foundation Model for Hematological Cell Images*.
 
-The repository covers SSL pretraining and checkpoint loading. It does not include the complete downstream classification, object-detection, semantic-segmentation, or instance-segmentation pipelines used to produce every result in the manuscript.
+The repository covers SSL pretraining and checkpoint loading.
 
 ## Downloads
 
@@ -12,6 +12,10 @@ Datasets and binary checkpoints are available separately on **Baidu Netdisk**:
 |---|---|---|---|
 | HemaMorph-Datasets | [Download datasets](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [Descriptions and licenses](datasets/README.md) |
 | HemaMorph-Weights | [Download weights](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [Checkpoint index and license](weights/README.md) |
+
+The dataset package contains classification images and labels, object-detection images and bounding-box annotations, segmentation images and annotations, unlabeled images, and pretraining cell crops grouped by source. WBCBench test labels are not included and must be requested from the provider.
+
+The weight package contains four SSL checkpoints for the ViT-B16 and ConvNeXt-B architectures at Stages 1 and 2, plus two Stage 1 supervised 86-class classifiers, one for each architecture. The SSL checkpoints include the full teacher model state.
 
 ## Repository layout
 
@@ -27,12 +31,10 @@ HemaMorph/
 └── README.md
 ```
 
-The `datasets/` and `weights/` directories contain documentation and metadata only. Images, annotations, private split tables and binary checkpoints are excluded from Git. Existing weight-loading examples expect the downloaded `HemaMorph-Weights` directory alongside this repository.
-
 ## Dataset notes
 
 - **WBCBench:** test labels are not included in this repository or the Baidu Netdisk package. Request access directly at [Xin-Tian/wbcbench2026 on Hugging Face](https://huggingface.co/datasets/Xin-Tian/wbcbench2026). Images are included in the separate dataset package; test labels must be obtained from the provider.
-- **SegPC:** metrics in this work are calculated on the **validation set**. The test set contains only original images and no mask labels; no publicly available test masks were found during dataset preparation.
+- **SegPC:** metrics in this work are calculated on the validation set. The test set contains only original images and no mask labels; no publicly available test masks were found during dataset preparation.
 
 ## Installation
 
@@ -166,7 +168,3 @@ Please cite the manuscript metadata in [CITATION.cff](CITATION.cff) and report t
 ## Licenses
 
 The HemaMorph source code is released under the [MIT License](LICENSE). Checkpoints remain subject to the license and terms for the upstream DINOv3 model and weights. Datasets are distributed under their own licenses; HemaMorph-owned `ZhongNan`, `ZhongNan-HR`, and `ZhongNan-Unlabeled` material is released under CC BY 4.0 by author authorization for this release. See [dataset licenses](datasets/LICENSE.md), [weight terms](weights/LICENSE.md), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-## Reproduction boundary
-
-Pinned dependencies make the code environment explicit. Small CPU runs, import checks, or unit tests do not reproduce the manuscript's full 100/30-epoch eight-GPU training, original private manifests, downstream pipelines, or reported metrics.
