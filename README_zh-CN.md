@@ -2,14 +2,20 @@
 
 本仓库提供 HemaMorph ViT-B 与 HemaMorph ConvNeXt-B 的两阶段自监督训练代码、公开权重离线加载接口和论文配置启动脚本。源码范围仅为自监督训练；论文中的完整分类、目标检测、语义分割和实例分割下游流水线不在本仓库内。
 
-## 百度网盘下载
+## 下载
 
-数据集和权重通过百度网盘单独发布，下载链接及提取码如下。
+数据集通过百度网盘发布，模型权重同时发布在 **Hugging Face** 和 **百度网盘**，下载链接及提取码如下。
 
-| 内容 | 百度网盘链接 | 提取码 | 仓库内文件 |
-|---|---|---|---|
-| HemaMorph-Datasets 数据集 | [下载数据集](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [说明及许可证](datasets/README_zh-CN.md) |
-| HemaMorph-Weights 权重 | [下载权重](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [权重索引及许可证](weights/README.md) |
+| 内容 | Hugging Face | 百度网盘链接 | 提取码 | 仓库内文件 |
+|---|---|---|---|---|
+| HemaMorph-Datasets 数据集 | — | [下载数据集](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [说明及许可证](datasets/README_zh-CN.md) |
+| HemaMorph-Weights 权重 | [yangxiaowai/HemaMorph](https://huggingface.co/yangxiaowai/HemaMorph) | [下载权重](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [权重索引及许可证](weights/README.md) |
+
+从 Hugging Face 下载权重到与本仓库同级的 `../HemaMorph-Weights` 目录：
+
+```bash
+hf download yangxiaowai/HemaMorph --local-dir ../HemaMorph-Weights
+```
 
 ## 仓库结构
 

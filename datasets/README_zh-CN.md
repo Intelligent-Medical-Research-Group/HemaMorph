@@ -1,6 +1,6 @@
 # HemaMorph 数据集
 
-此目录仅保存数据集说明、许可证和汇总索引。图像、标注和图像级索引由百度网盘单独发布，各数据卡描述的是网盘中的数据包。[下载入口](../README_zh-CN.md#百度网盘下载)。
+此目录仅保存数据集说明、许可证和汇总索引。图像、标注和图像级索引由百度网盘单独发布，各数据卡描述的是网盘中的数据包。[下载入口](../README_zh-CN.md#下载)。
 
 WBCBench 测试集标签不随 GitHub 仓库或百度网盘数据包发布，需在 [Hugging Face](https://huggingface.co/datasets/Xin-Tian/wbcbench2026) 自行申请。
 

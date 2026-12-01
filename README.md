@@ -6,16 +6,22 @@ The repository covers SSL pretraining and checkpoint loading.
 
 ## Downloads
 
-Datasets and binary checkpoints are available separately on **Baidu Netdisk**:
+Datasets are available on **Baidu Netdisk**, and binary checkpoints are available on both **Hugging Face** and **Baidu Netdisk**:
 
-| Package | Baidu Netdisk link | Extraction code | Repository files |
-|---|---|---|---|
-| HemaMorph-Datasets | [Download datasets](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [Descriptions and licenses](datasets/README.md) |
-| HemaMorph-Weights | [Download weights](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [Checkpoint index and license](weights/README.md) |
+| Package | Hugging Face | Baidu Netdisk | Extraction code | Repository files |
+|---|---|---|---|---|
+| HemaMorph-Datasets | — | [Download datasets](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [Descriptions and licenses](datasets/README.md) |
+| HemaMorph-Weights | [yangxiaowai/HemaMorph](https://huggingface.co/yangxiaowai/HemaMorph) | [Download weights](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [Checkpoint index and license](weights/README.md) |
 
 The dataset package contains classification images and labels, object-detection images and bounding-box annotations, segmentation images and annotations, unlabeled images, and pretraining cell crops grouped by source. WBCBench test labels are not included and must be requested from the provider.
 
 The weight package contains four SSL checkpoints for the ViT-B16 and ConvNeXt-B architectures at Stages 1 and 2, plus two Stage 1 supervised 86-class classifiers, one for each architecture. The SSL checkpoints include the full teacher model state.
+
+Download the weights from Hugging Face into `../HemaMorph-Weights` so the relative paths below work directly:
+
+```bash
+hf download yangxiaowai/HemaMorph --local-dir ../HemaMorph-Weights
+```
 
 ## Repository layout
 
