@@ -1,6 +1,6 @@
 # HemaMorph weights
 
-This directory contains the weight license, checkpoint index and SHA-256 checksum list. Binary checkpoints are distributed separately on [Hugging Face](https://huggingface.co/yangxiaowai/HemaMorph) (`yangxiaowai/HemaMorph`) and Baidu Netdisk. [Download entry](../README.md#downloads).
+This directory contains the weight license, checkpoint index and SHA-256 checksum list. Binary checkpoints are distributed separately on Hugging Face ([HemaMorph/Weights](https://huggingface.co/yangxiaowai/HemaMorph)) and Baidu Netdisk. [Download entry](../README.md#downloads).
 
 The external package contains four Stage 1/Stage 2 SSL checkpoints and two supervised 86-logit classifiers:
 

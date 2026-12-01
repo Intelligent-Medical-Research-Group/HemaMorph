@@ -9,7 +9,7 @@
 | 内容 | Hugging Face | 百度网盘链接 | 提取码 | 仓库内文件 |
 |---|---|---|---|---|
 | HemaMorph-Datasets 数据集 | — | [下载数据集](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [说明及许可证](datasets/README_zh-CN.md) |
-| HemaMorph-Weights 权重 | [yangxiaowai/HemaMorph](https://huggingface.co/yangxiaowai/HemaMorph) | [下载权重](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [权重索引及许可证](weights/README.md) |
+| HemaMorph-Weights 权重 | [HemaMorph/Weights](https://huggingface.co/yangxiaowai/HemaMorph) | [下载权重](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [权重索引及许可证](weights/README.md) |
 
 从 Hugging Face 下载权重到与本仓库同级的 `../HemaMorph-Weights` 目录：
 
