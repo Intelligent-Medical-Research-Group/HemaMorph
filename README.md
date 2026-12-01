@@ -6,12 +6,12 @@ The repository covers SSL pretraining and checkpoint loading.
 
 ## Downloads
 
-Datasets are available on **Baidu Netdisk**, and binary checkpoints are available on both **Hugging Face** and **Baidu Netdisk**:
+Datasets are available on **Google Drive** and **Baidu Netdisk**, and binary checkpoints are available on **Hugging Face**, **Google Drive**, and **Baidu Netdisk**:
 
-| Package | Hugging Face | Baidu Netdisk | Extraction code | Repository files |
-|---|---|---|---|---|
-| HemaMorph-Datasets | — | [Download datasets](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [Descriptions and licenses](datasets/README.md) |
-| HemaMorph-Weights | [HemaMorph/Weights](https://huggingface.co/yangxiaowai/HemaMorph) | [Download weights](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [Checkpoint index and license](weights/README.md) |
+| Package | Hugging Face | Google Drive | Baidu Netdisk | Extraction code | Repository files |
+|---|---|---|---|---|---|
+| HemaMorph-Datasets | — | [Download datasets](https://drive.google.com/drive/folders/1ILC-6KEQJp5d7hQKM-LhBxfe9AGnszgK) | [Download datasets](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [Descriptions and licenses](datasets/README.md) |
+| HemaMorph-Weights | [HemaMorph/Weights](https://huggingface.co/yangxiaowai/HemaMorph) | [Download weights](https://drive.google.com/drive/folders/1SNGGWY4u_zA5jQg_GGcQYQM4C7a8SN7F) | [Download weights](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [Checkpoint index and license](weights/README.md) |
 
 The dataset package contains classification images and labels, object-detection images and bounding-box annotations, segmentation images and annotations, unlabeled images, and pretraining cell crops grouped by source. WBCBench test labels are not included and must be requested from the provider.
 
@@ -39,7 +39,7 @@ HemaMorph/
 
 ## Dataset notes
 
-- **WBCBench:** test labels are not included in this repository or the Baidu Netdisk package. Request access directly at [Xin-Tian/wbcbench2026 on Hugging Face](https://huggingface.co/datasets/Xin-Tian/wbcbench2026). Images are included in the separate dataset package; test labels must be obtained from the provider.
+- **WBCBench:** test labels are not included in this repository or the external Google Drive / Baidu Netdisk packages. Request access directly at [Xin-Tian/wbcbench2026 on Hugging Face](https://huggingface.co/datasets/Xin-Tian/wbcbench2026). Images are included in the separate dataset package; test labels must be obtained from the provider.
 - **SegPC:** metrics in this work are calculated on the validation set. The test set contains only original images and no mask labels; no publicly available test masks were found during dataset preparation.
 
 ## Installation

@@ -1,8 +1,8 @@
 # HemaMorph 数据集
 
-此目录仅保存数据集说明、许可证和汇总索引。图像、标注和图像级索引由百度网盘单独发布，各数据卡描述的是网盘中的数据包。[下载入口](../README_zh-CN.md#下载)。
+此目录仅保存数据集说明、许可证和汇总索引。图像、标注和图像级索引由 Google Drive 和百度网盘单独发布，各数据卡描述的是外部网盘中的数据包。[下载入口](../README_zh-CN.md#下载)。
 
-WBCBench 测试集标签不随 GitHub 仓库或百度网盘数据包发布，需在 [Hugging Face](https://huggingface.co/datasets/Xin-Tian/wbcbench2026) 自行申请。
+WBCBench 测试集标签不随 GitHub 仓库或 Google Drive / 百度网盘数据包发布，需在 [Hugging Face](https://huggingface.co/datasets/Xin-Tian/wbcbench2026) 自行申请。
 
 SegPC 使用验证集计算指标；测试集只有原图，没有 mask，数据整理时未在公开网络来源中找到测试集 mask 标签。
 
@@ -20,4 +20,4 @@ SegPC 使用验证集计算指标；测试集只有原图，没有 mask，数据
 
 署名：Qingbin Wang、Jun Yang、Lüda Chen、Fuling Zhou，武汉大学中南医院血液内科。文献：*HemaMorph: A Million-Scale Self-Supervised Foundation Model for Hematological Cell Images*。第三方来源署名见各数据集 README。
 
-`inventory.json` 为网盘数据包的汇总索引；完整文件清单随网盘数据包提供。
+`inventory.json` 为网盘数据包的汇总索引；完整文件清单随 Google Drive 和百度网盘数据包提供。

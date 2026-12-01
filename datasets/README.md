@@ -1,8 +1,8 @@
 # HemaMorph Datasets
 
-This repository directory contains dataset descriptions, licenses and a summary inventory. Images, annotations and image-level indices are distributed separately on Baidu Netdisk; dataset cards describe that external package. [Download entry](../README.md#downloads).
+This repository directory contains dataset descriptions, licenses and a summary inventory. Images, annotations and image-level indices are distributed separately on Google Drive and Baidu Netdisk; dataset cards describe that external package. [Download entry](../README.md#downloads).
 
-WBCBench test labels are excluded from GitHub and Baidu Netdisk. [Request access on Hugging Face](https://huggingface.co/datasets/Xin-Tian/wbcbench2026).
+WBCBench test labels are excluded from GitHub, Google Drive, and Baidu Netdisk. [Request access on Hugging Face](https://huggingface.co/datasets/Xin-Tian/wbcbench2026).
 
 SegPC metrics use the validation set. Its test set contains original images only; public test masks were not found during dataset preparation.
 
@@ -24,4 +24,4 @@ Dataset READMEs contain a brief description, source attribution and license. Ima
 
 Qingbin Wang, Jun Yang, Lüda Chen and Fuling Zhou, Department of Hematology, Zhongnan Hospital of Wuhan University. *HemaMorph: A Million-Scale Self-Supervised Foundation Model for Hematological Cell Images*. Third-party source credits are recorded in each dataset README.
 
-`inventory.json` describes the external dataset package. Its full file manifest is included in the Baidu Netdisk package.
+`inventory.json` describes the external dataset package. Its full file manifest is included in the Google Drive and Baidu Netdisk packages.

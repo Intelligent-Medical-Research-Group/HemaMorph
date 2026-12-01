@@ -18,4 +18,4 @@ The newly authorized HemaMorph release of `ZhongNan`, `ZhongNan-HR`, and `ZhongN
 
 The supplied manuscript did not specify licenses for the paper, code, model checkpoints, or source datasets. The repository MIT license, the author-authorized CC BY 4.0 data release, and the upstream terms described above are the release terms selected after that manuscript was prepared.
 
-Repository copies of the applicable terms are in [datasets/LICENSE.md](datasets/LICENSE.md) and [weights/LICENSE.md](weights/LICENSE.md). WBCBench test-label access is available through the [provider application page](https://huggingface.co/datasets/Xin-Tian/wbcbench2026); its test labels are not redistributed here or in the Baidu Netdisk package.
+Repository copies of the applicable terms are in [datasets/LICENSE.md](datasets/LICENSE.md) and [weights/LICENSE.md](weights/LICENSE.md). WBCBench test-label access is available through the [provider application page](https://huggingface.co/datasets/Xin-Tian/wbcbench2026); its test labels are not redistributed here or in the external Google Drive and Baidu Netdisk packages.

@@ -4,12 +4,12 @@
 
 ## 下载
 
-数据集通过百度网盘发布，模型权重同时发布在 **Hugging Face** 和 **百度网盘**，下载链接及提取码如下。
+数据集同时发布在 **Google Drive** 和 **百度网盘**，模型权重同时发布在 **Hugging Face**、**Google Drive** 和 **百度网盘**，下载链接及提取码如下。
 
-| 内容 | Hugging Face | 百度网盘链接 | 提取码 | 仓库内文件 |
-|---|---|---|---|---|
-| HemaMorph-Datasets 数据集 | — | [下载数据集](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [说明及许可证](datasets/README_zh-CN.md) |
-| HemaMorph-Weights 权重 | [HemaMorph/Weights](https://huggingface.co/yangxiaowai/HemaMorph) | [下载权重](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [权重索引及许可证](weights/README.md) |
+| 内容 | Hugging Face | Google Drive | 百度网盘链接 | 提取码 | 仓库内文件 |
+|---|---|---|---|---|---|
+| HemaMorph-Datasets 数据集 | — | [下载数据集](https://drive.google.com/drive/folders/1ILC-6KEQJp5d7hQKM-LhBxfe9AGnszgK) | [下载数据集](https://pan.baidu.com/s/1eIDwmb3j3U5UGoUbN4YO1A) | `6mpn` | [说明及许可证](datasets/README_zh-CN.md) |
+| HemaMorph-Weights 权重 | [HemaMorph/Weights](https://huggingface.co/yangxiaowai/HemaMorph) | [下载权重](https://drive.google.com/drive/folders/1SNGGWY4u_zA5jQg_GGcQYQM4C7a8SN7F) | [下载权重](https://pan.baidu.com/s/1u8Lv2EQ3QA75csbKp2DPCw) | `nfpx` | [权重索引及许可证](weights/README.md) |
 
 从 Hugging Face 下载权重到与本仓库同级的 `../HemaMorph-Weights` 目录：
 
@@ -23,7 +23,7 @@ hf download yangxiaowai/HemaMorph --local-dir ../HemaMorph-Weights
 
 ## 数据集说明
 
-- **WBCBench：** 测试集标签不随本仓库或百度网盘数据包发布。申请链接：[https://huggingface.co/datasets/Xin-Tian/wbcbench2026](https://huggingface.co/datasets/Xin-Tian/wbcbench2026)。图像包含在单独的数据包中，测试标签需向提供方自行申请。
+- **WBCBench：** 测试集标签不随本仓库或 Google Drive / 百度网盘数据包发布。申请链接：[https://huggingface.co/datasets/Xin-Tian/wbcbench2026](https://huggingface.co/datasets/Xin-Tian/wbcbench2026)。图像包含在单独的数据包中，测试标签需向提供方自行申请。
 - **SegPC：** 使用**验证集计算指标**。测试集只有原图，没有 mask；数据整理时未在公开网络来源中找到测试集 mask 标签。
 
 ## 安装
