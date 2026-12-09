@@ -1,0 +1,969 @@
+{
+  "format_version": 1,
+  "collection": "HemaMorph-Datasets",
+  "generated_at": "2026-12-09T07:31:10.843658+00:00",
+  "path_format": "POSIX paths relative to the HemaMorph-Datasets root",
+  "hashing": {
+    "algorithm": "sha256",
+    "hashed_file_count": 961850,
+    "unhashed_file_count": 768677,
+    "scope_counts": {
+      "release_metadata_full_readback": 44,
+      "selected_small_metadata_or_annotation": 14595,
+      "archive_payload_sha256": 944749,
+      "size_only": 768677,
+      "remote_source_full_readback": 2462
+    },
+    "note": "Existing data checksums are retained; edited documentation hashes are updated. Hash scope is recorded per file."
+  },
+  "excluded_entries": {
+    "system metadata files": 369801
+  },
+  "totals": {
+    "file_count": 1730527,
+    "bytes": 177811619299,
+    "extensions": {
+      ".md": {
+        "file_count": 33,
+        "bytes": 23130
+      },
+      ".txt": {
+        "file_count": 13372,
+        "bytes": 10152702
+      },
+      ".json": {
+        "file_count": 4447,
+        "bytes": 446784656
+      },
+      ".tif": {
+        "file_count": 81214,
+        "bytes": 5063530472
+      },
+      ".xlsx": {
+        "file_count": 3,
+        "bytes": 95827
+      },
+      ".csv": {
+        "file_count": 16,
+        "bytes": 9268174
+      },
+      ".jsonl": {
+        "file_count": 4,
+        "bytes": 150577206
+      },
+      ".tiff": {
+        "file_count": 18365,
+        "bytes": 11756436750
+      },
+      ".sums": {
+        "file_count": 1,
+        "bytes": 936615
+      },
+      ".jpg": {
+        "file_count": 1525747,
+        "bytes": 63268214554
+      },
+      ".jpeg": {
+        "file_count": 25009,
+        "bytes": 250457741
+      },
+      ".png": {
+        "file_count": 41595,
+        "bytes": 6046470556
+      },
+      ".bmp": {
+        "file_count": 20349,
+        "bytes": 90798950398
+      },
+      "<none>": {
+        "file_count": 1,
+        "bytes": 1065
+      },
+      ".xml": {
+        "file_count": 364,
+        "bytes": 1214393
+      },
+      ".yaml": {
+        "file_count": 2,
+        "bytes": 425
+      },
+      ".pdf": {
+        "file_count": 1,
+        "bytes": 1285790
+      },
+      ".zip": {
+        "file_count": 4,
+        "bytes": 7218845
+      }
+    }
+  },
+  "tasks": {
+    "classification": {
+      "file_count": 1039843,
+      "bytes": 109725263668,
+      "extensions": {
+        ".md": {
+          "file_count": 15,
+          "bytes": 10166
+        },
+        ".tif": {
+          "file_count": 81214,
+          "bytes": 5063530472
+        },
+        ".xlsx": {
+          "file_count": 1,
+          "bytes": 11323
+        },
+        ".csv": {
+          "file_count": 14,
+          "bytes": 9052097
+        },
+        ".jsonl": {
+          "file_count": 4,
+          "bytes": 150577206
+        },
+        ".tiff": {
+          "file_count": 18365,
+          "bytes": 11756436750
+        },
+        ".sums": {
+          "file_count": 1,
+          "bytes": 936615
+        },
+        ".jpg": {
+          "file_count": 871089,
+          "bytes": 21658543723
+        },
+        ".jpeg": {
+          "file_count": 25009,
+          "bytes": 250457741
+        },
+        ".png": {
+          "file_count": 27587,
+          "bytes": 1556282554
+        },
+        ".bmp": {
+          "file_count": 16541,
+          "bytes": 69279418478
+        },
+        ".json": {
+          "file_count": 3,
+          "bytes": 6543
+        }
+      },
+      "subdatasets": {
+        "ALL-IDB2": {
+          "file_count": 261,
+          "bytes": 3575728,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 605
+            },
+            ".jpg": {
+              "file_count": 260,
+              "bytes": 3575123
+            }
+          }
+        },
+        "AML-Hehr": {
+          "file_count": 81217,
+          "bytes": 5063663559,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 848
+            },
+            ".tif": {
+              "file_count": 81214,
+              "bytes": 5063530472
+            },
+            ".xlsx": {
+              "file_count": 1,
+              "bytes": 11323
+            },
+            ".csv": {
+              "file_count": 1,
+              "bytes": 120916
+            }
+          }
+        },
+        "AML-Matek": {
+          "file_count": 18368,
+          "bytes": 11759853680,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 817
+            },
+            ".jsonl": {
+              "file_count": 1,
+              "bytes": 2479498
+            },
+            ".tiff": {
+              "file_count": 18365,
+              "bytes": 11756436750
+            },
+            ".sums": {
+              "file_count": 1,
+              "bytes": 936615
+            }
+          }
+        },
+        "Acevedo": {
+          "file_count": 17094,
+          "bytes": 281240611,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 743
+            },
+            ".jpg": {
+              "file_count": 17093,
+              "bytes": 281239868
+            }
+          }
+        },
+        "BM-MDS": {
+          "file_count": 25013,
+          "bytes": 258050472,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 650
+            },
+            ".jpeg": {
+              "file_count": 25009,
+              "bytes": 250457741
+            },
+            ".jsonl": {
+              "file_count": 1,
+              "bytes": 5722850
+            },
+            ".csv": {
+              "file_count": 2,
+              "bytes": 1869231
+            }
+          }
+        },
+        "BMC": {
+          "file_count": 171376,
+          "bytes": 6935480954,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 587
+            },
+            ".jpg": {
+              "file_count": 171374,
+              "bytes": 6935479966
+            },
+            ".csv": {
+              "file_count": 1,
+              "bytes": 401
+            }
+          }
+        },
+        "Bodzas": {
+          "file_count": 16028,
+          "bytes": 69237506059,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 601
+            },
+            ".bmp": {
+              "file_count": 16027,
+              "bytes": 69237505458
+            }
+          }
+        },
+        "CytoData": {
+          "file_count": 553770,
+          "bytes": 9316105070,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 757
+            },
+            ".jpg": {
+              "file_count": 553768,
+              "bytes": 9187761715
+            },
+            ".jsonl": {
+              "file_count": 1,
+              "bytes": 128342598
+            }
+          }
+        },
+        "KU-PBC": {
+          "file_count": 31492,
+          "bytes": 583920249,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 548
+            },
+            ".jpg": {
+              "file_count": 31488,
+              "bytes": 565892050
+            },
+            ".jsonl": {
+              "file_count": 1,
+              "bytes": 14032260
+            },
+            ".csv": {
+              "file_count": 2,
+              "bytes": 3995391
+            }
+          }
+        },
+        "LDWBC": {
+          "file_count": 22648,
+          "bytes": 1031012201,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 604
+            },
+            ".jpg": {
+              "file_count": 22645,
+              "bytes": 1031011353
+            },
+            ".csv": {
+              "file_count": 2,
+              "bytes": 244
+            }
+          }
+        },
+        "LISC": {
+          "file_count": 518,
+          "bytes": 41918820,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 537
+            },
+            ".bmp": {
+              "file_count": 514,
+              "bytes": 41913020
+            },
+            ".json": {
+              "file_count": 2,
+              "bytes": 5093
+            },
+            ".csv": {
+              "file_count": 1,
+              "bytes": 170
+            }
+          }
+        },
+        "Raabin-WBC": {
+          "file_count": 16634,
+          "bytes": 573620708,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 569
+            },
+            ".jpg": {
+              "file_count": 16633,
+              "bytes": 573620139
+            }
+          }
+        },
+        "WBCBench": {
+          "file_count": 55017,
+          "bytes": 2988222210,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 953
+            },
+            ".jpg": {
+              "file_count": 55012,
+              "bytes": 2986637373
+            },
+            ".csv": {
+              "file_count": 4,
+              "bytes": 1583884
+            }
+          }
+        },
+        "Warty-pig": {
+          "file_count": 2817,
+          "bytes": 93326912,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 776
+            },
+            ".jpg": {
+              "file_count": 2816,
+              "bytes": 93326136
+            }
+          }
+        },
+        "ZhongNan": {
+          "file_count": 27590,
+          "bytes": 1557766435,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 571
+            },
+            ".png": {
+              "file_count": 27587,
+              "bytes": 1556282554
+            },
+            ".json": {
+              "file_count": 1,
+              "bytes": 1450
+            },
+            ".csv": {
+              "file_count": 1,
+              "bytes": 1481860
+            }
+          }
+        }
+      },
+      "actual_subpackages": [
+        "ALL-IDB2",
+        "AML-Hehr",
+        "AML-Matek",
+        "Acevedo",
+        "BM-MDS",
+        "BMC",
+        "Bodzas",
+        "CytoData",
+        "KU-PBC",
+        "LDWBC",
+        "LISC",
+        "Raabin-WBC",
+        "WBCBench",
+        "Warty-pig",
+        "ZhongNan"
+      ]
+    },
+    "object_detection": {
+      "file_count": 32287,
+      "bytes": 4738744089,
+      "extensions": {
+        "<none>": {
+          "file_count": 1,
+          "bytes": 1065
+        },
+        ".xml": {
+          "file_count": 364,
+          "bytes": 1214393
+        },
+        ".txt": {
+          "file_count": 13363,
+          "bytes": 9975083
+        },
+        ".jpg": {
+          "file_count": 7889,
+          "bytes": 285224531
+        },
+        ".md": {
+          "file_count": 4,
+          "bytes": 1992
+        },
+        ".csv": {
+          "file_count": 1,
+          "bytes": 203680
+        },
+        ".yaml": {
+          "file_count": 2,
+          "bytes": 425
+        },
+        ".xlsx": {
+          "file_count": 2,
+          "bytes": 84504
+        },
+        ".png": {
+          "file_count": 10648,
+          "bytes": 4417321883
+        },
+        ".pdf": {
+          "file_count": 1,
+          "bytes": 1285790
+        },
+        ".zip": {
+          "file_count": 4,
+          "bytes": 7218845
+        },
+        ".json": {
+          "file_count": 8,
+          "bytes": 16211898
+        }
+      },
+      "subdatasets": {
+        "BCCD": {
+          "file_count": 735,
+          "bytes": 9006146,
+          "extensions": {
+            "<none>": {
+              "file_count": 1,
+              "bytes": 1065
+            },
+            ".xml": {
+              "file_count": 364,
+              "bytes": 1214393
+            },
+            ".txt": {
+              "file_count": 4,
+              "bytes": 11152
+            },
+            ".jpg": {
+              "file_count": 364,
+              "bytes": 7575393
+            },
+            ".md": {
+              "file_count": 1,
+              "bytes": 463
+            },
+            ".csv": {
+              "file_count": 1,
+              "bytes": 203680
+            }
+          }
+        },
+        "LCD": {
+          "file_count": 15052,
+          "bytes": 286516388,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 523
+            },
+            ".yaml": {
+              "file_count": 1,
+              "bytes": 311
+            },
+            ".jpg": {
+              "file_count": 7525,
+              "bytes": 277649138
+            },
+            ".txt": {
+              "file_count": 7525,
+              "bytes": 8866416
+            }
+          }
+        },
+        "LeukemiaAttri": {
+          "file_count": 13973,
+          "bytes": 4397383906,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 465
+            },
+            ".png": {
+              "file_count": 9388,
+              "bytes": 4373545743
+            },
+            ".zip": {
+              "file_count": 4,
+              "bytes": 7218845
+            },
+            ".json": {
+              "file_count": 8,
+              "bytes": 16211898
+            },
+            ".txt": {
+              "file_count": 4572,
+              "bytes": 406955
+            }
+          }
+        },
+        "TXL-PBC": {
+          "file_count": 2527,
+          "bytes": 45837649,
+          "extensions": {
+            ".txt": {
+              "file_count": 1262,
+              "bytes": 690560
+            },
+            ".md": {
+              "file_count": 1,
+              "bytes": 541
+            },
+            ".xlsx": {
+              "file_count": 2,
+              "bytes": 84504
+            },
+            ".yaml": {
+              "file_count": 1,
+              "bytes": 114
+            },
+            ".png": {
+              "file_count": 1260,
+              "bytes": 43776140
+            },
+            ".pdf": {
+              "file_count": 1,
+              "bytes": 1285790
+            }
+          }
+        }
+      },
+      "actual_subpackages": [
+        "BCCD",
+        "LCD",
+        "LeukemiaAttri",
+        "TXL-PBC"
+      ]
+    },
+    "pretraining_crops": {
+      "file_count": 600620,
+      "bytes": 9254349928,
+      "extensions": {
+        ".jpg": {
+          "file_count": 596186,
+          "bytes": 9126987526
+        },
+        ".md": {
+          "file_count": 4,
+          "bytes": 1478
+        },
+        ".json": {
+          "file_count": 4429,
+          "bytes": 127342267
+        },
+        ".txt": {
+          "file_count": 1,
+          "bytes": 18657
+        }
+      },
+      "subdatasets": {
+        "BCCD": {
+          "file_count": 372,
+          "bytes": 4674677,
+          "extensions": {
+            ".jpg": {
+              "file_count": 372,
+              "bytes": 4674677
+            }
+          }
+        },
+        "KRD": {
+          "file_count": 600,
+          "bytes": 11592481,
+          "extensions": {
+            ".jpg": {
+              "file_count": 600,
+              "bytes": 11592481
+            }
+          }
+        },
+        "LCD": {
+          "file_count": 57975,
+          "bytes": 876142729,
+          "extensions": {
+            ".jpg": {
+              "file_count": 57975,
+              "bytes": 876142729
+            }
+          }
+        },
+        "SegPC": {
+          "file_count": 4384,
+          "bytes": 65671763,
+          "extensions": {
+            ".jpg": {
+              "file_count": 4384,
+              "bytes": 65671763
+            }
+          }
+        },
+        "TXL-PBC": {
+          "file_count": 1298,
+          "bytes": 21538159,
+          "extensions": {
+            ".jpg": {
+              "file_count": 1298,
+              "bytes": 21538159
+            }
+          }
+        },
+        "ZhongNan-Unlabeled": {
+          "file_count": 331314,
+          "bytes": 4845805633,
+          "extensions": {
+            ".jpg": {
+              "file_count": 326883,
+              "bytes": 4718444134
+            },
+            ".json": {
+              "file_count": 4429,
+              "bytes": 127342267
+            },
+            ".txt": {
+              "file_count": 1,
+              "bytes": 18657
+            },
+            ".md": {
+              "file_count": 1,
+              "bytes": 575
+            }
+          }
+        },
+        "Leukemia-0.2": {
+          "file_count": 148735,
+          "bytes": 2439769708,
+          "extensions": {
+            ".jpg": {
+              "file_count": 148734,
+              "bytes": 2439769531
+            },
+            ".md": {
+              "file_count": 1,
+              "bytes": 177
+            }
+          }
+        },
+        "LeukemiaAttri": {
+          "file_count": 32943,
+          "bytes": 653568201,
+          "extensions": {
+            ".jpg": {
+              "file_count": 32942,
+              "bytes": 653568015
+            },
+            ".md": {
+              "file_count": 1,
+              "bytes": 186
+            }
+          }
+        },
+        "ZhongNan-HR": {
+          "file_count": 22998,
+          "bytes": 335586037,
+          "extensions": {
+            ".jpg": {
+              "file_count": 22998,
+              "bytes": 335586037
+            }
+          }
+        }
+      },
+      "actual_subpackages": [
+        "BCCD",
+        "KRD",
+        "LCD",
+        "Leukemia-0.2",
+        "LeukemiaAttri",
+        "SegPC",
+        "TXL-PBC",
+        "ZhongNan-HR",
+        "ZhongNan-Unlabeled"
+      ]
+    },
+    "segmentation": {
+      "file_count": 10845,
+      "bytes": 22500064078,
+      "extensions": {
+        ".md": {
+          "file_count": 5,
+          "bytes": 3628
+        },
+        ".csv": {
+          "file_count": 1,
+          "bytes": 12397
+        },
+        ".jpg": {
+          "file_count": 3666,
+          "bytes": 604996059
+        },
+        ".bmp": {
+          "file_count": 3808,
+          "bytes": 21519531920
+        },
+        ".png": {
+          "file_count": 3360,
+          "bytes": 72866119
+        },
+        ".txt": {
+          "file_count": 1,
+          "bytes": 18657
+        },
+        ".json": {
+          "file_count": 4,
+          "bytes": 302635298
+        }
+      },
+      "subdatasets": {
+        "KRD": {
+          "file_count": 1202,
+          "bytes": 23978352,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 324
+            },
+            ".csv": {
+              "file_count": 1,
+              "bytes": 12397
+            },
+            ".jpg": {
+              "file_count": 1200,
+              "bytes": 23965631
+            }
+          }
+        },
+        "SegPC": {
+          "file_count": 3907,
+          "bytes": 21488669233,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 1320
+            },
+            ".bmp": {
+              "file_count": 3408,
+              "bytes": 21479932640
+            },
+            ".png": {
+              "file_count": 498,
+              "bytes": 8735273
+            }
+          }
+        },
+        "Zheng-D1": {
+          "file_count": 601,
+          "bytes": 12769693,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 556
+            },
+            ".bmp": {
+              "file_count": 300,
+              "bytes": 12593880
+            },
+            ".png": {
+              "file_count": 300,
+              "bytes": 175257
+            }
+          }
+        },
+        "Zheng-D2": {
+          "file_count": 201,
+          "bytes": 27163113,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 539
+            },
+            ".bmp": {
+              "file_count": 100,
+              "bytes": 27005400
+            },
+            ".png": {
+              "file_count": 100,
+              "bytes": 157174
+            }
+          }
+        },
+        "ZhongNan-HR": {
+          "file_count": 4934,
+          "bytes": 947483687,
+          "extensions": {
+            ".txt": {
+              "file_count": 1,
+              "bytes": 18657
+            },
+            ".md": {
+              "file_count": 1,
+              "bytes": 889
+            },
+            ".json": {
+              "file_count": 4,
+              "bytes": 302635298
+            },
+            ".jpg": {
+              "file_count": 2466,
+              "bytes": 581030428
+            },
+            ".png": {
+              "file_count": 2462,
+              "bytes": 63798415
+            }
+          }
+        }
+      },
+      "actual_subpackages": [
+        "KRD",
+        "SegPC",
+        "Zheng-D1",
+        "Zheng-D2",
+        "ZhongNan-HR"
+      ]
+    },
+    "unlabeled": {
+      "file_count": 46922,
+      "bytes": 31593069741,
+      "extensions": {
+        ".md": {
+          "file_count": 2,
+          "bytes": 807
+        },
+        ".txt": {
+          "file_count": 1,
+          "bytes": 18657
+        },
+        ".jpg": {
+          "file_count": 46917,
+          "bytes": 31592462715
+        },
+        ".json": {
+          "file_count": 2,
+          "bytes": 587562
+        }
+      },
+      "subdatasets": {
+        "Leukemia-0.2": {
+          "file_count": 20001,
+          "bytes": 25266212740,
+          "extensions": {
+            ".md": {
+              "file_count": 1,
+              "bytes": 311
+            },
+            ".jpg": {
+              "file_count": 20000,
+              "bytes": 25266212429
+            }
+          }
+        },
+        "ZhongNan-Unlabeled": {
+          "file_count": 26921,
+          "bytes": 6326857001,
+          "extensions": {
+            ".txt": {
+              "file_count": 1,
+              "bytes": 18657
+            },
+            ".jpg": {
+              "file_count": 26917,
+              "bytes": 6326250286
+            },
+            ".md": {
+              "file_count": 1,
+              "bytes": 496
+            },
+            ".json": {
+              "file_count": 2,
+              "bytes": 587562
+            }
+          }
+        }
+      },
+      "actual_subpackages": [
+        "Leukemia-0.2",
+        "ZhongNan-Unlabeled"
+      ]
+    }
+  }
+}

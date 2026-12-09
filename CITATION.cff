@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use HemaMorph, please cite the manuscript below and identify the checkpoint and stage used."
+title: "HemaMorph"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Qingbin
+  - family-names: Yang
+    given-names: Jun
+  - family-names: Chen
+    given-names: Lüda
+  - family-names: Zhou
+    given-names: Fuling
+    email: zhoufuling@whu.edu.cn
+license: MIT
+preferred-citation:
+  type: article
+  title: "HemaMorph: A Million-Scale Self-Supervised Foundation Model for Hematological Cell Images"
+  authors:
+    - family-names: Wang
+      given-names: Qingbin
+    - family-names: Yang
+      given-names: Jun
+    - family-names: Chen
+      given-names: Lüda
+    - family-names: Zhou
+      given-names: Fuling
